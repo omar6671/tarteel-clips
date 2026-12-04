@@ -1,6 +1,6 @@
 # Tarteel clips
 
-30 vertical clips (1080x1920, 30fps). Raw links work as direct video URLs for Buffer.
+30 vertical clips (1080x1920, original frame rate: 24 or 25 fps). Raw links work as direct video URLs for Buffer.
 
 | # | File | Hook | Raw link |
 |---|---|---|---|
