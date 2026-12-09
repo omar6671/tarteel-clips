@@ -2,6 +2,8 @@
 
 30 vertical clips (1080x1920, original frame rate: 24 or 25 fps). Raw links work as direct video URLs for Buffer.
 
+Second campaign (وحي | الشيخ أحمد النفيس): see [wahy/](wahy/README.md) — 30 clips, captions in [wahy/captions.md](wahy/captions.md).
+
 | # | File | Hook | Raw link |
 |---|---|---|---|
 | 1 | 01_split_aisha_qaf.mp4 | مو عربية.. بس اسمع كيف تقرأ 🤍 | https://raw.githubusercontent.com/omar6671/tarteel-clips/main/tarteel/01_split_aisha_qaf.mp4 |
